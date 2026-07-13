@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "label": "IMAP connections",
+        "description": "Store IMAP server access settings and credentials",
+        "icon": "fas fa-server"
+    },
+    "defaultDefinableInline": true,
+    "defaultDefinableAtProjectLevel": true,
+    "pluginParams": [],
+    "params": [
+        {
+            "name": "host",
+            "label": "IMAP host",
+            "type": "STRING",
+            "mandatory": true
+        },
+        {
+            "name": "port",
+            "label": "Port",
+            "type": "INT",
+            "mandatory": false
+        },
+        {
+            "name": "use_ssl",
+            "label": " ",
+            "type": "BOOLEAN",
+            "description": "Use SSL/TLS",
+            "defaultValue": true
+        },
+        {
+            "name": "username",
+            "label": "Username",
+            "type": "STRING",
+            "mandatory": true
+        },
+        {
+            "name": "password",
+            "label": "Password",
+            "type": "PASSWORD",
+            "mandatory": true
+        }
+    ]
+}

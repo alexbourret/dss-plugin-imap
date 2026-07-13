@@ -1,0 +1,42 @@
+{
+    "meta": {
+        "label": "IMAP Emails",
+        "description": "Read emails from an IMAP mailbox",
+        "icon": "fas fa-envelope"
+    },
+    "kind": "PYTHON",
+    "readable": true,
+    "writable": false,
+    "supportAppend": false,
+    "hasCount": true,
+    "params": [
+        {
+            "name": "connection",
+            "label": "IMAP preset",
+            "type": "PRESET",
+            "parameterSetId": "imap-connection"
+        },
+        {
+            "name": "mailbox",
+            "label": "Mailbox",
+            "type": "STRING",
+            "defaultValue": "INBOX",
+            "mandatory": true
+        },
+        {
+            "name": "search_criterion",
+            "label": "IMAP search criterion",
+            "type": "STRING",
+            "defaultValue": "ALL",
+            "description": "Examples: ALL, UNSEEN, FROM \"alerts@example.com\", SINCE 1-Jun-2026",
+            "mandatory": true
+        },
+        {
+            "name": "fetch_body",
+            "label": " ",
+            "type": "BOOLEAN",
+            "description": "Fetch email body content",
+            "defaultValue": true
+        }
+    ]
+}
